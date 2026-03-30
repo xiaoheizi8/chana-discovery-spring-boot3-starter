@@ -1,0 +1,10 @@
+com\chanacode\spring\boot\starter\discovery\ChaNaDiscoveryAutoConfiguration.class
+com\chanacode\spring\boot\starter\discovery\ChaNaService.class
+com\chanacode\spring\boot\starter\discovery\ChaNaClient$ServiceInstanceInfo.class
+com\chanacode\spring\boot\starter\discovery\EnableChaNaDiscovery.class
+com\chanacode\spring\boot\starter\discovery\ChaNaDiscoveryProperties.class
+com\chanacode\spring\boot\starter\discovery\ChaNaClient.class
+com\chanacode\spring\boot\starter\discovery\ChaNaDiscoveryProperties$Refresh.class
+com\chanacode\spring\boot\starter\discovery\ChaNaServiceApplicationRegistrar.class
+com\chanacode\spring\boot\starter\discovery\ChaNaServiceRegistry.class
+META-INF\spring-configuration-metadata.json

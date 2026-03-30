@@ -1,0 +1,103 @@
+{
+  "groups": [
+    {
+      "name": "chana.discovery",
+      "type": "com.chanacode.spring.boot.starter.discovery.ChaNaDiscoveryProperties",
+      "sourceType": "com.chanacode.spring.boot.starter.discovery.ChaNaDiscoveryProperties"
+    },
+    {
+      "name": "chana.discovery.refresh",
+      "type": "com.chanacode.spring.boot.starter.discovery.ChaNaDiscoveryProperties$Refresh",
+      "sourceType": "com.chanacode.spring.boot.starter.discovery.ChaNaDiscoveryProperties"
+    }
+  ],
+  "properties": [
+    {
+      "name": "chana.discovery.auto-register",
+      "type": "java.lang.Boolean",
+      "sourceType": "com.chanacode.spring.boot.starter.discovery.ChaNaDiscoveryProperties",
+      "defaultValue": true
+    },
+    {
+      "name": "chana.discovery.connect-timeout",
+      "type": "java.lang.Integer",
+      "sourceType": "com.chanacode.spring.boot.starter.discovery.ChaNaDiscoveryProperties",
+      "defaultValue": 5000
+    },
+    {
+      "name": "chana.discovery.enabled",
+      "type": "java.lang.Boolean",
+      "sourceType": "com.chanacode.spring.boot.starter.discovery.ChaNaDiscoveryProperties",
+      "defaultValue": true
+    },
+    {
+      "name": "chana.discovery.group",
+      "type": "java.lang.String",
+      "sourceType": "com.chanacode.spring.boot.starter.discovery.ChaNaDiscoveryProperties",
+      "defaultValue": "DEFAULT_GROUP"
+    },
+    {
+      "name": "chana.discovery.heartbeat-interval",
+      "type": "java.lang.Long",
+      "sourceType": "com.chanacode.spring.boot.starter.discovery.ChaNaDiscoveryProperties",
+      "defaultValue": 5000
+    },
+    {
+      "name": "chana.discovery.http-port",
+      "type": "java.lang.Integer",
+      "description": "已弃用：控制台 HTTP 端口仅给人读，不参与 Netty 注册；可保留兼容旧 yml",
+      "sourceType": "com.chanacode.spring.boot.starter.discovery.ChaNaDiscoveryProperties",
+      "defaultValue": 9998
+    },
+    {
+      "name": "chana.discovery.namespace",
+      "type": "java.lang.String",
+      "sourceType": "com.chanacode.spring.boot.starter.discovery.ChaNaDiscoveryProperties",
+      "defaultValue": "default"
+    },
+    {
+      "name": "chana.discovery.read-timeout",
+      "type": "java.lang.Integer",
+      "sourceType": "com.chanacode.spring.boot.starter.discovery.ChaNaDiscoveryProperties",
+      "defaultValue": 30000
+    },
+    {
+      "name": "chana.discovery.refresh.enabled",
+      "type": "java.lang.Boolean",
+      "sourceType": "com.chanacode.spring.boot.starter.discovery.ChaNaDiscoveryProperties$Refresh",
+      "defaultValue": true
+    },
+    {
+      "name": "chana.discovery.refresh.interval",
+      "type": "java.lang.Long",
+      "sourceType": "com.chanacode.spring.boot.starter.discovery.ChaNaDiscoveryProperties$Refresh",
+      "defaultValue": 30000
+    },
+    {
+      "name": "chana.discovery.server-host",
+      "type": "java.lang.String",
+      "sourceType": "com.chanacode.spring.boot.starter.discovery.ChaNaDiscoveryProperties",
+      "defaultValue": "localhost"
+    },
+    {
+      "name": "chana.discovery.server-port",
+      "type": "java.lang.Integer",
+      "description": "注册中心 Netty 端口，与 chana-registry 的 chana.netty.port 一致",
+      "sourceType": "com.chanacode.spring.boot.starter.discovery.ChaNaDiscoveryProperties",
+      "defaultValue": 9999
+    },
+    {
+      "name": "chana.discovery.version",
+      "type": "java.lang.String",
+      "sourceType": "com.chanacode.spring.boot.starter.discovery.ChaNaDiscoveryProperties",
+      "defaultValue": "1.0.0"
+    },
+    {
+      "name": "chana.discovery.weight",
+      "type": "java.lang.Integer",
+      "sourceType": "com.chanacode.spring.boot.starter.discovery.ChaNaDiscoveryProperties",
+      "defaultValue": 100
+    }
+  ],
+  "hints": []
+}
